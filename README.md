@@ -51,12 +51,15 @@ ecommerce-data-pipeline/
 ├── src/
 │   ├── extraction/
 │   │   └── extract_users.py
+|   |   |__ extract_products.py
 │   │
 │   ├── transformation/
 │   │   └── transform_users.py
+|   |   |__ transform_products.py
 │   │
 │   └── loading/
 │       └── load_users.py
+|       |__ load_products.py
 │
 ├── config.py
 ├── requirements.txt
@@ -167,7 +170,7 @@ Computer Science Engineering Student | Aspiring Data Engineer
 
 GitHub: https://github.com/vinaiprasanna
 
-LinkedIn: https://www.linkedin.com/in/vinaiprasanna/
+LinkedIn: https://www.linkedin.com/in/vinaiprasanna-t-b0a668332
 
 ---
 
