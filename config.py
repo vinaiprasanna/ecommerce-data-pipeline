@@ -1,6 +1,0 @@
-
-DB_HOST = "localhost"
-DB_PORT = "5432"
-DB_NAME = "ecommerce_dw"
-DB_USER = "postgres"
-DB_PASSWORD = "vinai@121#"
