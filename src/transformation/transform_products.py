@@ -1,7 +1,7 @@
 import pandas as pd
 import json
 
-with open("data/raw/product.json","r",encoding="utf-8")as file:
+with open("data/raw/products.json","r",encoding="utf-8")as file:
     data=json.load(file)
 
 products = data["products"]
@@ -14,14 +14,14 @@ print(df.head())
 print("information about the dataset")
 print(df.info())
 
-df=df[["id","title","category","price","discountpercentage","stocks","rating","brand"]]
+df=df[["id","title","category","price","discountPercentage","stock","rating","brand"]]
 
 print("Missing values")
 print(df.isnull().sum())
 
 print(df.drop_duplicates(subset=["id"]))
 
-print(df.dropna(subset=["id,price"]))
+print(df.dropna(subset=["id","price"]))
 
 df.to_csv("data/processed/cleaned_products.csv",index=False)
 
