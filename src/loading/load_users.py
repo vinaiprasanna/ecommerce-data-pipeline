@@ -1,7 +1,7 @@
 
 import sys
 from pathlib import Path
-
+import psycopg2
 import pandas as pd
 from sqlalchemy import create_engine, URL, text
 
